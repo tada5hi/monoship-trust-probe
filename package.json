@@ -1,0 +1,8 @@
+{
+  "name": "@tada5hi/monoship-trust-probe",
+  "version": "0.1.0",
+  "description": "Throwaway probe for testing monoship trusted publishing setup. Do not use.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/tada5hi/monoship-trust-probe.git" },
+  "publishConfig": { "access": "public" }
+}
